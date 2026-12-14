@@ -1,84 +1,112 @@
 <div align="center">
-  <h1>John Miguel Sarmiento</h1>
-  <h3>Backend & Cloud Solution Developer</h3>
-  <p><i>Building secure, high-concurrency systems with a focus on infrastructure reliability.</i></p>
-  
-  <p align="center">
-    <a href="mailto:miggylowkey@gmail.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <a href="https://www.linkedin.com/in/miggy-zxc-32028139a/">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-  </p>
+
+# JOHN MIGUEL SARMIENTO
+
+**Electrical Engineering Aspirant &nbsp;|&nbsp; Cybersecurity &nbsp;|&nbsp; Networking &nbsp;|&nbsp; Cloud Infrastructure**
+
+Philippines
+
+<br/>
+
+![Electrical Engineering](https://img.shields.io/badge/ELECTRICAL_ENGINEERING-0F172A?style=flat-square&logoColor=white)
+![Cybersecurity](https://img.shields.io/badge/CYBERSECURITY-0F172A?style=flat-square&logoColor=white)
+![Networking](https://img.shields.io/badge/NETWORKING-0F172A?style=flat-square&logoColor=white)
+![Cloud Infrastructure](https://img.shields.io/badge/CLOUD_INFRASTRUCTURE-0F172A?style=flat-square&logoColor=white)
+
+<br/>
+
+*ICT student pursuing an engineering-focused path across electrical systems, computer networks, cybersecurity, and cloud infrastructure. This profile documents personal engineering labs, technical experiments, and structured learning projects.*
+
 </div>
 
 ---
 
-## About Me
+### `01` &nbsp; Engineering Focus
 
-I am a systems and infrastructure developer based in the Philippines. I specialize in bridging the gap between raw cloud compute and high-performance backend services. My approach centers on building reproducible environments, ensuring secure deployments, and maintaining code that is clean, concurrent, and highly observable.
-
-Currently, I am diving deep into **AWS Identity & Access Management (IAM)** and network traffic monitoring to sharpen my focus on cloud security architecture.
-
----
-
-## Developer Workflow: AWS Execution
-
-* **Infrastructure Design:** I map out AWS resources (VPC, Subnets, Security Groups) to ensure network isolation before configuring compute.
-* **Immutable Provisioning:** I use Terraform to define environments as code, ensuring development and production parity to eliminate "works on my machine" issues.
-* **Pipeline Integrity:** My GitHub Actions pipelines enforce strict linting and automated security scans on Terraform HCL and Dockerfiles before any infrastructure is provisioned.
-* **Containerized Backends:** I package Java and Go services into minimal Docker images, optimizing for fast cold starts and low memory overhead on AWS ECS/Fargate.
-* **Observability & Logs:** I leverage structured logging and CloudWatch to ensure production issues are traceable back to specific commits or deployment versions.
+| Discipline | Areas of Study & Practice |
+| :--- | :--- |
+| **Electrical Engineering** | Circuit fundamentals, electronics, measurements, and simulation |
+| **Cybersecurity** | Linux security, authentication, access control, cryptography, and defensive analysis |
+| **Networking** | TCP/IP, subnetting, routing, DNS, HTTP/TLS, and network segmentation |
+| **Cloud Infrastructure** | AWS, infrastructure as code (IaC), virtual networking, identity management, and cloud operations |
 
 ---
 
-## System Architecture & Tools
+### `02` &nbsp; Featured Projects & Labs
 
-**Cloud & Orchestration**<br>
-[![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)](https://aws.amazon.com/)
-[![Terraform](https://img.shields.io/badge/terraform-%23623CE4.svg?style=for-the-badge&logo=terraform&logoColor=white)](https://www.terraform.io/)
-[![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
-[![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)](https://kubernetes.io/)
+#### Cloud Infrastructure
 
-**Databases & Event Streaming**<br>
-[![PostgreSQL](https://img.shields.io/badge/postgresql-4169e1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![DynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white)](https://aws.amazon.com/dynamodb/)
-[![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka)](https://kafka.apache.org/)
-[![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io/)
+| Project | Repository Contents | Scope |
+| :--- | :--- | :---: |
+| **`AWS Infrastructure Modules`** | Terraform modules for VPC, EC2, ECS, IAM, and load balancing | ![IaC Source](https://img.shields.io/badge/IAC_SOURCE-1E293B?style=flat-square) |
+| **`Event-Driven Cloud Infrastructure`** | Python Lambda handlers and Terraform modules for EventBridge, API Gateway, and related cloud resources | ![IaC Source](https://img.shields.io/badge/IAC_SOURCE-1E293B?style=flat-square) |
+| **`AWS Database Infrastructure`** | Terraform configurations for RDS, EC2, VPC, IAM, KMS, and DNS-related resources | ![IaC Source](https://img.shields.io/badge/IAC_SOURCE-1E293B?style=flat-square) |
 
-**Backend, Scripting & CI/CD**<br>
-[![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)](https://go.dev/)
-[![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
-[![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.oracle.com/java/)
-[![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)](https://www.python.org/)
-[![Mojo](https://img.shields.io/badge/Mojo-%23FF4500.svg?style=for-the-badge&logo=modular&logoColor=white)](https://www.modular.com/mojo)
-[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.linux.org/)
-[![Bash](https://img.shields.io/badge/bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)](https://www.gnu.org/software/bash/)
-[![GitHub Actions](https://img.shields.io/badge/github%20actions-%232088FF.svg?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/features/actions)
+> **Scope Note:** The cloud project descriptions above reflect existing repository source files, not verified live deployments or production responsibilities.
 
-**Monitoring & Observability**<br>
-[![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white)](https://prometheus.io/)
+#### Electrical Engineering, Cybersecurity & Networking
+
+| Track | Repository / Initiative | Status |
+| :--- | :--- | :---: |
+| **Electrical Engineering** | **`Electrolab`** — Electrical and electronics laboratory repository; awaiting initial implementation and documented experiments. | ![Planned](https://img.shields.io/badge/PLANNED-334155?style=flat-square) |
+| **Cybersecurity & Networking** | **Practical Security & Network Labs** — Hands-on labs covering network analysis, system hardening, access controls, and security verification; completed labs will be published with scope, reproducible steps, and results. | ![In Progress](https://img.shields.io/badge/IN_PROGRESS-2563EB?style=flat-square) |
 
 ---
 
-## Production Work
+### `03` &nbsp; Technical Toolkit
 
-### Multi-Module Cloud Infrastructure Architecture
-> **Tech Stack:** Terraform, AWS (VPC, EC2, ECR), GitHub Actions
-* **Architecture:** A production-grade, multi-file IaC setup that provisions an isolated virtual network, secure firewalls, and scalable compute resources.
-* **Automation:** Integrated with a live GitHub Actions CI/CD pipeline that enforces strict syntax validations and executes dry-run state plans on every commit.
-* [**[ Cloud Infrastracture ]**](https://github.com/miggylowkey-blip/cloud-lambda-driven-infrastracture)
+| Domain | Tools, Technologies & Fundamentals |
+| :--- | :--- |
+| **Cloud & IaC** | ![AWS](https://img.shields.io/badge/AWS-0F172A?style=flat-square&logo=amazonwebservices&logoColor=FF9900) ![Terraform](https://img.shields.io/badge/Terraform-0F172A?style=flat-square&logo=terraform&logoColor=844FBA) &nbsp;`EC2` · `S3` · `IAM` · `VPC` · `Lambda` · `RDS` |
+| **Systems** | ![Linux](https://img.shields.io/badge/Linux-0F172A?style=flat-square&logo=linux&logoColor=FCC624) ![Bash](https://img.shields.io/badge/Bash-0F172A?style=flat-square&logo=gnubash&logoColor=FFFFFF) ![Docker](https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=2496ED) ![Kubernetes](https://img.shields.io/badge/Kubernetes-0F172A?style=flat-square&logo=kubernetes&logoColor=326CE5) &nbsp;`SSH` · `Kubernetes Fundamentals` |
+| **Networking & Security** | `TCP/IP` · `DNS` · `TLS` · `Network Segmentation` · `Authentication` · `System Permissions` |
+| **Dev & Verification** | ![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=flat-square&logo=github&logoColor=FFFFFF) ![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB) &nbsp;`Technical Documentation` · `Reproducible Testing` |
+| **Electrical Engineering** | `Circuit Theory` · `Electronics Fundamentals` · `Simulation & Measurement Labs (Planned)` |
 
-### Containerized Go API Gateway & Cloud Infrastructure Engine
-> **Tech Stack:** Go (Golang), HashiCorp Terraform (HCL), Kubernetes, Docker, Trivy, Kubesec, GitHub Actions
-* **Backend Core:** Engineered a production-grade Go REST API using standard project layouts (`cmd/api`, `internal`), managing structured micro-routing and automated SQL database migrations.
-* **Infrastructure as Code (IaC):** Designed a modular Terraform architecture to safely provision automated environments, isolating compute resources and secure private container networks.
-* **Orchestration & DevSecOps:** Packaged the service into lightweight Docker containers orchestrated via Kubernetes manifests. Implemented shift-left security scanning utilizing `Trivy` for filesystem audits and `Kubesec` for static analysis of Kubernetes security profiles.
-* [**[ API ]**](https://github.com/miggylowkey-blip/API-MANAGEMENT)
+---
+
+### `04` &nbsp; Standards & Background
+
+<table>
+<tr>
+<td valign="top" width="56%">
+
+**Project Standards**
+
+- Explain the problem, architecture, assumptions, and limitations.
+- Include reproducible instructions, test cases, and evidence when available.
+- Clearly distinguish proposed designs, local tests, and actual deployments.
+- Use synthetic data and authorized lab environments; never publish credentials, confidential data, or private infrastructure details.
+- Document AI assistance where applicable and independently verify the resulting work.
+
+</td>
+<td valign="top" width="44%">
+
+**Engineering Approach**
+
+```text
+01  Understand the fundamentals.
+02  Work within authorized environments.
+03  Test assumptions systematically.
+04  Document results clearly.
+05  Improve designs based on evidence.
+```
+
+**Education**
+
+- **Senior High School — ICT** *(Currently Enrolled)*
+- Preparing to pursue an undergraduate degree in **Electrical Engineering**.
+
+</td>
+</tr>
+</table>
 
 ---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=miggylowkey-blip&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
+
+[![LinkedIn](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0F172A?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+
+*Fundamentals first. Verified through evidence.*
+
 </div>
